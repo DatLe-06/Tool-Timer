@@ -1,0 +1,5 @@
+{
+  "name": "Sequential Countdown Timer",
+  "description": "A web application that allows users to create and run multiple countdown timers in sequence, with customizable names, repetitions, and durations for each timer.",
+  "requestFramePermissions": []
+}
